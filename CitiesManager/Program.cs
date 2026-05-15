@@ -14,6 +14,7 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
+app.UseHsts();
 app.UseHttpsRedirection();
 
 app.UseAuthorization();
