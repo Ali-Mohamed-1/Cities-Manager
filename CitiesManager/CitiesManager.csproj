@@ -4,6 +4,9 @@
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <BaseOutputPath></BaseOutputPath>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <DocumentationFile>H:\.NET\CitiesManager\CitiesManager\CitiesManager\apis.xml</DocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>

@@ -14,7 +14,9 @@ builder.Services.AddOpenApi();
 
 // Swagger
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(options => {
+    options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, "apis.xml"));
+});
 
 var app = builder.Build();
 

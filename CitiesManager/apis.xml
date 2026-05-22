@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CitiesManager</name>
+    </assembly>
+    <members>
+        <member name="M:CitiesManager.Controllers.CitiesController.GetCities">
+            <summary>
+            Get all cities
+            </summary>
+        </member>
+        <member name="T:CitiesManager.Migrations.initialMigration">
+            <inheritdoc />
+        </member>
+        <member name="M:CitiesManager.Migrations.initialMigration.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:CitiesManager.Migrations.initialMigration.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:CitiesManager.Migrations.initialMigration.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

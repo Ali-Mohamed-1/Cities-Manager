@@ -21,6 +21,9 @@ namespace CitiesManager.Controllers
 
         // if the happy path returns a typed object, prefer ActionResult<T>. Otherwise IActionResult is cleaner
 
+        /// <summary>
+        /// Get all cities
+        /// </summary>
         [HttpGet]
         public async Task<ActionResult<IEnumerable<City>>> GetCities()
         {
