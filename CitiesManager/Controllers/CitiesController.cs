@@ -25,6 +25,8 @@ namespace CitiesManager.Controllers
         /// Get all cities
         /// </summary>
         [HttpGet]
+        // [Produces("application/json")] // specifying response content type
+        // [Consumes("application/json")] // specifying request content type
         public async Task<ActionResult<IEnumerable<City>>> GetCities()
         {
             return await _context.Cities.ToListAsync();
